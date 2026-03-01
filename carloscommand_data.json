@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "text": "Buy Milk",
+      "due_date": "",
+      "done": true,
+      "created": "2026-03-01"
+    },
+    {
+      "text": "Buy butter",
+      "due_date": "",
+      "done": false,
+      "created": "2026-03-01"
+    },
+    {
+      "text": "Upload to Github",
+      "due_date": "",
+      "done": false,
+      "created": "2026-03-01"
+    }
+  ],
+  "focus": [
+    "",
+    "",
+    ""
+  ],
+  "notes": "",
+  "goals": []
+}

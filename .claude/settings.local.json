@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\cgalv\\\\OneDrive\\\\Documents\\\\ClaudeCode\" -Recurse -Include \"package.json\",\"vite.config.*\",\"next.config.*\",\"nuxt.config.*\",\"webpack.config.*\",\"manage.py\",\"app.py\",\"main.py\",\"server.py\",\"Procfile\",\"docker-compose.yml\",\"docker-compose.yaml\",\".env\",\"requirements.txt\",\"pyproject.toml\",\"Cargo.toml\",\"go.mod\" -ErrorAction SilentlyContinue)",
+      "Bash(Select-Object FullName)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(streamlit --version)",
+      "Bash(python -m streamlit --version)",
+      "Bash(pip --version)",
+      "Bash(pip show streamlit)",
+      "Bash(pip show requests)",
+      "Bash(pip install streamlit requests)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python -c \"import streamlit; print\\(''found''\\)\")",
+      "Bash(where python)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(python -c \"import streamlit; import streamlit.__file__ as f; print\\(f\\)\")",
+      "Bash(python -c \"import streamlit; print\\(streamlit.__file__\\)\")",
+      "Bash(taskkill /f /pid 10828)",
+      "Bash(cmd /c \"taskkill /f /pid 10828\")",
+      "Bash(cmd /c \"taskkill /f /pid 10828 2>&1\")",
+      "Bash(cmd /c \"taskkill /F /PID 10828\")",
+      "Bash(python -c \"import os, signal; os.kill\\(10828, signal.SIGTERM\\)\")",
+      "Bash(python -c \"import os, signal; os.kill\\(10828, signal.SIGKILL\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\(''C:/Users/cgalv/OneDrive/Documents/ClaudeCode/CGapp.py'', doraise=True\\); print\\(''Syntax OK''\\)\")"
+    ]
+  }
+}

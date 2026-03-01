@@ -1,0 +1,13 @@
+[theme]
+# A clean dark theme that's easy on the eyes
+base                   = "dark"
+primaryColor           = "#3b82f6"       # blue accent for buttons, checkboxes
+backgroundColor        = "#0f172a"       # very dark navy background
+secondaryBackgroundColor = "#1e293b"     # slightly lighter for cards/sidebar
+textColor              = "#e2e8f0"       # soft white text
+font                   = "sans serif"
+
+[server]
+# Prevents Streamlit from opening a browser tab automatically
+# (useful if you're launching from a terminal)
+headless = true
